@@ -1,0 +1,7 @@
+.app-shell .content .total { border: 0; background: var(--green-dark); color: #fff; }
+.app-shell .content .total .kicker,
+.app-shell .content .total .small { color: #d7e6e3; }
+.app-shell .content .total .big { font-size: 36px; }
+.app-shell .content .card .row { align-items: flex-start; }
+.app-shell .content .pill { white-space: nowrap; }
+.app-shell .content .btn.danger:hover { background: #fff6f5; }

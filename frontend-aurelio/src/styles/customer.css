@@ -1,0 +1,16 @@
+.app-shell .content .cat,
+.app-shell .content .card,
+.app-shell .content .banner,
+.app-shell .content .tab,
+.app-shell .content .chip {
+  transition: border-color 140ms ease, box-shadow 140ms ease, transform 140ms ease;
+}
+.app-shell .content .cat:hover,
+.app-shell .content .card:hover {
+  border-color: #cfe0dd;
+  box-shadow: 0 7px 20px rgba(16, 40, 36, 0.075);
+}
+.app-shell .content .cat:active,
+.app-shell .content .card:active { transform: translateY(1px); }
+.app-shell .content .banner:hover { background: #0d403c; }
+.app-shell .content .search .input { min-height: 46px; }

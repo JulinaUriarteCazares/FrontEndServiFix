@@ -1,0 +1,8 @@
+.app-shell .content .step { min-height: 30px; }
+.app-shell .content .step > div:last-child { padding: 1px 0 3px; }
+.app-shell .content .total { border-color: #d7e3e1; }
+.app-shell .content .qty { margin: 12px 0; }
+.app-shell .content .qty button { cursor: pointer; transition: background 140ms ease; }
+.app-shell .content .qty button:hover { background: #d7e8e6; }
+.app-shell .content .chips .chip { min-height: 34px; }
+.app-shell .content .btn.danger:hover { background: #fff6f5; }

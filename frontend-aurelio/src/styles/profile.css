@@ -1,0 +1,3 @@
+.app-shell .content .upload { display: block; width: 100%; }
+.app-shell .content input[type="file"].field { padding: 9px; }
+.app-shell .content .okbox, .app-shell .content .err { margin-top: 8px; }
